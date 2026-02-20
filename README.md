@@ -1,2 +1,2 @@
 # bkbjbgujgvujgv
-google.com
+https://google.com
